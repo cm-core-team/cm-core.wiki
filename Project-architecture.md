@@ -1,0 +1,1 @@
+Here you can define the approx. architecture of the project so that we have a general idea of what we're making 😂
