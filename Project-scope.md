@@ -10,3 +10,4 @@ In my mind the general idea is so that there can be an easy way to manage necess
 These features can be split up into their own separate "mini-applications" so that they can be enabled/disabled on demand based on a congregations needs.
 
 
+Some change
