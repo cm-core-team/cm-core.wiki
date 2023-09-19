@@ -7,6 +7,6 @@ In my mind the general idea is so that there can be an easy way to manage necess
 * scheduling duties for the meetings (hall cleaning, platform, AV)
 * add more interesting ideas as you see fit :)
 
-These can be split up into microservices so that they can be enabled on demand.
+These features can be split up into their own separate "mini-applications" so that they can be enabled/disabled on demand based on a congregations needs.
 
 
